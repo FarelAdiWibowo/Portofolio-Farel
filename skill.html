@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills - Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">Farel Adi Wibowo</div>
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="skill.html">Skills</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-icons">
+        <div class="skill-icon">
+            <i class="fab fa-python fa-3x"></i>
+            <p>Python: Experienced in scripting and automation.</p>
+        </div>
+        <div class="skill-icon">
+            <i class="fab fa-html5 fa-3x"></i>
+            <p>HTML: Building structured and semantic web pages.</p>
+        </div>
+        <div class="skill-icon">
+            <i class="fab fa-css3-alt fa-3x"></i>
+            <p>CSS: Creating responsive and aesthetic layouts.</p>
+        </div>
+        <div class="skill-icon">
+            <i class="fab fa-java fa-3x"></i>
+            <p>Java: Understanding OOP and backend logic.</p>
+        </div>
+        <div class="skill-icon">
+            <i class="fas fa-code fa-3x"></i>
+            <p>C/C++: Knowledge in algorithms and problem solving.</p>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <p>&copy; 2025 Farel Adi Wibowo. All Rights Reserved.</p>
+</footer>
+
+<script src="transition.js"></script>
+<script>
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("nav-links");
+hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+</script>
+</body>
+</html>

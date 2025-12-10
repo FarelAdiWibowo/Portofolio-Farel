@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">Farel Adi Wibowo</div>
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="skill.html">Skills</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="projects">
+    <h2>My Projects</h2>
+    <div class="project-cards">
+        <div class="project-card">
+            <div class="project-inner">
+                <div class="project-front">
+                    <h3>FoodShop Web</h3>
+                    <p>Responsive food selling website with cart and checkout simulation.</p>
+                </div>
+                <div class="project-back">
+                    <a href="https://fareladiwibowo.github.io/e-commerce-basic/" target="_blank">Open Project</a>
+                </div>
+            </div>
+        </div>
+        <!-- Tambahkan project lain -->
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Farel Adi Wibowo. All Rights Reserved.</p>
+</footer>
+
+<script src="transition.js"></script>
+<script>
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("nav-links");
+hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+</script>
+</body>
+</html>
